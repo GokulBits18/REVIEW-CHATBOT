@@ -21,7 +21,7 @@ client = InferenceClient(
 # UI
 st.set_page_config(page_title="AI Review Bot")
 
-st.title("🤖 AI Review Sentiment Chatbot")
+st.title(" AI Review Sentiment Chatbot")
 
 review = st.text_area("Enter your review")
 
